@@ -1,0 +1,650 @@
+[
+  {
+    "roll": "01",
+    "name": "AARYAN RAOSAHEB DESHMUKH",
+    "department": "IT",
+    "erpId": "STACOET26214",
+    "examinationRoll": "26UIT001",
+    "prn": "26UG320IT001",
+    "batch": "F"
+  },
+  {
+    "roll": "02",
+    "name": "ACHAL GANESH HARAMKAR",
+    "department": "AI & DS",
+    "erpId": "STACOET26147",
+    "examinationRoll": "26UAD002",
+    "prn": "26UG320AD002",
+    "batch": "A"
+  },
+  {
+    "roll": "03",
+    "name": "AIRAF KHAN AOUSAF KHAN",
+    "department": "CSE",
+    "erpId": "STACOET2610",
+    "examinationRoll": "26UCS004",
+    "prn": "26UG320CS004",
+    "batch": "B"
+  },
+  {
+    "roll": "04",
+    "name": "ANIKET MANOHAR LODHE",
+    "department": "MECH",
+    "erpId": "STACOET26288",
+    "examinationRoll": "26UME009",
+    "prn": "26UG320ME009",
+    "batch": "G"
+  },
+  {
+    "roll": "05",
+    "name": "ANJALI RAMESHWAR MORE",
+    "department": "AI & DS",
+    "erpId": "STACOET26152",
+    "examinationRoll": "26UAD006",
+    "prn": "26UG320AD006",
+    "batch": "A"
+  },
+  {
+    "roll": "06",
+    "name": "ATHARV GAJANAN SURJAN",
+    "department": "MECH",
+    "erpId": "STACOET26290",
+    "examinationRoll": "26UME011",
+    "prn": "26UG320ME011",
+    "batch": "-"
+  },
+  {
+    "roll": "07",
+    "name": "BHAKTI NANDKISHOR KOLHE",
+    "department": "MECH",
+    "erpId": "STACOET26292",
+    "examinationRoll": "26UME012",
+    "prn": "26UG320ME012",
+    "batch": "G"
+  },
+  {
+    "roll": "08",
+    "name": "CHETNA KISHOR VARHADE",
+    "department": "IT",
+    "erpId": "STACOET26222",
+    "examinationRoll": "26UIT009",
+    "prn": "26UG320IT009",
+    "batch": "F"
+  },
+  {
+    "roll": "09",
+    "name": "DEEP SUNIL JOSHI",
+    "department": "CSE",
+    "erpId": "STACOET2623",
+    "examinationRoll": "26UCS016",
+    "prn": "26UG320CS016",
+    "batch": "B"
+  },
+  {
+    "roll": "10",
+    "name": "DEVANAND DEVIDAS SAPKAL",
+    "department": "IT",
+    "erpId": "STACOET26224",
+    "examinationRoll": "26UIT010",
+    "prn": "26UG320IT010",
+    "batch": "F"
+  },
+  {
+    "roll": "11",
+    "name": "DHANANJAY AMBADAS BODKHE",
+    "department": "CHEM",
+    "erpId": "STACOET26412",
+    "examinationRoll": "26UCH006",
+    "prn": "26UG320CH006",
+    "batch": "B"
+  },
+  {
+    "roll": "12",
+    "name": "DHANRAJ VIKAS SONAWAL",
+    "department": "CHEM",
+    "erpId": "STACOET26413",
+    "examinationRoll": "26UCH007",
+    "prn": "26UG320CH007",
+    "batch": "B"
+  },
+  {
+    "roll": "13",
+    "name": "DINESH SHIVLAL SHIRALE",
+    "department": "IT",
+    "erpId": "STACOET26226",
+    "examinationRoll": "26UIT012",
+    "prn": "26UG320IT012",
+    "batch": "F"
+  },
+  {
+    "roll": "14",
+    "name": "DIVYA SUNIL THAKARE",
+    "department": "CSE",
+    "erpId": "STACOET2627",
+    "examinationRoll": "26UCS020",
+    "prn": "26UG320CS020",
+    "batch": "B"
+  },
+  {
+    "roll": "15",
+    "name": "GOPAL DAMODHAR POPHALE",
+    "department": "CSE",
+    "erpId": "STACOET2633",
+    "examinationRoll": "26UCS028",
+    "prn": "26UG320CS028",
+    "batch": "C"
+  },
+  {
+    "roll": "16",
+    "name": "HARSHAD DILIP KATE",
+    "department": "MECH",
+    "erpId": "STACOET26300",
+    "examinationRoll": "26UME018",
+    "prn": "26UG320ME018",
+    "batch": "H"
+  },
+  {
+    "roll": "17",
+    "name": "JANVI SANTOSH DANGE",
+    "department": "EXTC",
+    "erpId": "STACOET26360",
+    "examinationRoll": "26UET012",
+    "prn": "26UG320ET012",
+    "batch": "E"
+  },
+  {
+    "roll": "18",
+    "name": "KHUSHI ANANT HIWALE",
+    "department": "CSE",
+    "erpId": "STACOET2648",
+    "examinationRoll": "26UCS040",
+    "prn": "26UG320CS040",
+    "batch": "C"
+  },
+  {
+    "roll": "19",
+    "name": "KHUSHI BABURAO JAYALE",
+    "department": "MECH",
+    "erpId": "STACOET26304",
+    "examinationRoll": "26UME022",
+    "prn": "26UG320ME022",
+    "batch": "H"
+  },
+  {
+    "roll": "20",
+    "name": "KRISHNA BHAGWAN INGLE",
+    "department": "AI & DS",
+    "erpId": "STACOET26170",
+    "examinationRoll": "26UAD023",
+    "prn": "26UG320AD023",
+    "batch": "A"
+  },
+  {
+    "roll": "21",
+    "name": "MAHESH RAJENDRA MAHALE",
+    "department": "CSE",
+    "erpId": "STACOET2656",
+    "examinationRoll": "26UCS048",
+    "prn": "26UG320CS048",
+    "batch": "C"
+  },
+  {
+    "roll": "22",
+    "name": "MANJULA GANESH CHEKE",
+    "department": "CSE",
+    "erpId": "STACOET2657",
+    "examinationRoll": "26UCS049",
+    "prn": "26UG320CS049",
+    "batch": "C"
+  },
+  {
+    "roll": "23",
+    "name": "MAYUR JAYPRAKASH HAJARI",
+    "department": "CHEM",
+    "erpId": "STACOET26419",
+    "examinationRoll": "26UCH013",
+    "prn": "26UG320CH013",
+    "batch": "B"
+  },
+  {
+    "roll": "24",
+    "name": "MILIND LAXMAN SALAVE",
+    "department": "CSE",
+    "erpId": "STACOET2659",
+    "examinationRoll": "26UCS051",
+    "prn": "26UG320CS051",
+    "batch": "C"
+  },
+  {
+    "roll": "25",
+    "name": "MITALI SUNIL RAMTEKE",
+    "department": "CSE",
+    "erpId": "STACOET2660",
+    "examinationRoll": "26UCS052",
+    "prn": "26UG320CS052",
+    "batch": "C"
+  },
+  {
+    "roll": "26",
+    "name": "MOHINI GAJANAN KHADSE",
+    "department": "CHEM",
+    "erpId": "STACOET26422",
+    "examinationRoll": "26UCH015",
+    "prn": "26UG320CH015",
+    "batch": "B"
+  },
+  {
+    "roll": "27",
+    "name": "MRUNAL SUNIL RATHOD",
+    "department": "AI & DS",
+    "erpId": "STACOET26174",
+    "examinationRoll": "26UAD028",
+    "prn": "26UG320AD028",
+    "batch": "A"
+  },
+  {
+    "roll": "28",
+    "name": "MURLI KARTIK",
+    "department": "CHEM",
+    "erpId": "STACOET26416",
+    "examinationRoll": "26UCH011",
+    "prn": "26UG320CH011",
+    "batch": "B"
+  },
+  {
+    "roll": "29",
+    "name": "NAMRATA SANDIP UNHALE",
+    "department": "AI & DS",
+    "erpId": "STACOET26177",
+    "examinationRoll": "26UAD031",
+    "prn": "26UG320AD031",
+    "batch": "A"
+  },
+  {
+    "roll": "30",
+    "name": "NISHA PRABHAKAR MANGALKAR",
+    "department": "CSE",
+    "erpId": "STACOET2668",
+    "examinationRoll": "26UCS060",
+    "prn": "26UG320CS060",
+    "batch": "C"
+  },
+  {
+    "roll": "31",
+    "name": "OM SANDIP WANKHEDE",
+    "department": "AI & DS",
+    "erpId": "STACOET26180",
+    "examinationRoll": "26UAD036",
+    "prn": "26UG320AD036",
+    "batch": "A"
+  },
+  {
+    "roll": "32",
+    "name": "PAWAN PRAKASH BARHATE",
+    "department": "EXTC",
+    "erpId": "STACOET26351",
+    "examinationRoll": "26UET027",
+    "prn": "26UG320ET027",
+    "batch": "E"
+  },
+  {
+    "roll": "33",
+    "name": "PIYUSH GANESH WAGH",
+    "department": "EXTC",
+    "erpId": "STACOET26374",
+    "examinationRoll": "26UET028",
+    "prn": "26UG320ET028",
+    "batch": "E"
+  },
+  {
+    "roll": "34",
+    "name": "POOJA BHAGWAN INGOLE",
+    "department": "AI & DS",
+    "erpId": "STACOET26182",
+    "examinationRoll": "26UAD038",
+    "prn": "26UG320AD038",
+    "batch": "A"
+  },
+  {
+    "roll": "35",
+    "name": "PRACHI PURUSHOTTAM KHARABE",
+    "department": "CSE",
+    "erpId": "STACOET2680",
+    "examinationRoll": "26UCS070",
+    "prn": "26UG320CS070",
+    "batch": "C"
+  },
+  {
+    "roll": "36",
+    "name": "PRAJWAL BADRINATH KARLE",
+    "department": "CSE",
+    "erpId": "STACOET2681",
+    "examinationRoll": "26UCS071",
+    "prn": "26UG320CS071",
+    "batch": "C"
+  },
+  {
+    "roll": "37",
+    "name": "PRAJWAL SANJAY DEVKAR",
+    "department": "EXTC",
+    "erpId": "STACOET26353",
+    "examinationRoll": "26UET029",
+    "prn": "26UG320ET029",
+    "batch": "E"
+  },
+  {
+    "roll": "38",
+    "name": "PRANAV SAMADHAN JAYBHAYE",
+    "department": "CSE",
+    "erpId": "STACOET2682",
+    "examinationRoll": "26UCS072",
+    "prn": "26UG320CS072",
+    "batch": "C"
+  },
+  {
+    "roll": "39",
+    "name": "PRANITA AJIT DESHMUKH",
+    "department": "IT",
+    "erpId": "STACOET26249",
+    "examinationRoll": "26UIT035",
+    "prn": "26UG320IT035",
+    "batch": "F"
+  },
+  {
+    "roll": "40",
+    "name": "PRASAD MURLIDHAR MAHALE",
+    "department": "EXTC",
+    "erpId": "STACOET26375",
+    "examinationRoll": "26UET030",
+    "prn": "26UG320ET030",
+    "batch": "E"
+  },
+  {
+    "roll": "41",
+    "name": "PRATHAMESH PRAKASH PANPATIL",
+    "department": "MECH",
+    "erpId": "STACOET26315",
+    "examinationRoll": "26UME038",
+    "prn": "26UG320ME038",
+    "batch": "-"
+  },
+  {
+    "roll": "42",
+    "name": "PRATHAMESH RAMESHWAR PANDIT",
+    "department": "CSE",
+    "erpId": "STACOET2685",
+    "examinationRoll": "26UCS075",
+    "prn": "26UG320CS075",
+    "batch": "D"
+  },
+  {
+    "roll": "43",
+    "name": "RENUKA SANTOSH SHINGNE",
+    "department": "IT",
+    "erpId": "STACOET26257",
+    "examinationRoll": "26UIT043",
+    "prn": "26UG320IT043",
+    "batch": "G"
+  },
+  {
+    "roll": "44",
+    "name": "ROSHAN PRAVIN PARALKAR",
+    "department": "IT",
+    "erpId": "STACOET26258",
+    "examinationRoll": "26UIT044",
+    "prn": "26UG320IT044",
+    "batch": "G"
+  },
+  {
+    "roll": "45",
+    "name": "RUTUJA KAILAS MAHARKHEDE",
+    "department": "EXTC",
+    "erpId": "STACOET26383",
+    "examinationRoll": "26UET039",
+    "prn": "26UG320ET039",
+    "batch": "E"
+  },
+  {
+    "roll": "46",
+    "name": "SAKSHI DNYANESHWAR BARBDE",
+    "department": "IT",
+    "erpId": "STACOET26262",
+    "examinationRoll": "26UIT048",
+    "prn": "26UG320IT048",
+    "batch": "G"
+  },
+  {
+    "roll": "47",
+    "name": "SAKSHI SHIVDAS DHANVE",
+    "department": "CSE",
+    "erpId": "STACOET26104",
+    "examinationRoll": "26UCS095",
+    "prn": "26UG320CS095",
+    "batch": "D"
+  },
+  {
+    "roll": "48",
+    "name": "SAMRUDDHI GAJANAN CHAVAND",
+    "department": "CSE",
+    "erpId": "STACOET26105",
+    "examinationRoll": "26UCS096",
+    "prn": "26UG320CS096",
+    "batch": "D"
+  },
+  {
+    "roll": "49",
+    "name": "SANIKA NANDKISHOR DHARME",
+    "department": "EXTC",
+    "erpId": "STACOET26356",
+    "examinationRoll": "26UET043",
+    "prn": "26UG320ET043",
+    "batch": "E"
+  },
+  {
+    "roll": "50",
+    "name": "SANJIVANI DNYANESHWAR PARASANE",
+    "department": "CSE",
+    "erpId": "STACOET26107",
+    "examinationRoll": "26UCS098",
+    "prn": "26UG320CS098",
+    "batch": "D"
+  },
+  {
+    "roll": "51",
+    "name": "SANKET HARI BARHATE",
+    "department": "MECH",
+    "erpId": "STACOET26326",
+    "examinationRoll": "26UME045",
+    "prn": "26UG320ME045",
+    "batch": "H"
+  },
+  {
+    "roll": "52",
+    "name": "SANSKRUTI RAJABHAU TIKAR",
+    "department": "IT",
+    "erpId": "STACOET26277",
+    "examinationRoll": "26UIT049",
+    "prn": "26UG320IT049",
+    "batch": "G"
+  },
+  {
+    "roll": "53",
+    "name": "SARANG VIJAY BAHEKAR",
+    "department": "AI & DS",
+    "erpId": "STACOET26189",
+    "examinationRoll": "26UAD045",
+    "prn": "26UG320AD045",
+    "batch": "A"
+  },
+  {
+    "roll": "54",
+    "name": "SHARANG VINAY JOSHI",
+    "department": "IT",
+    "erpId": "STACOET26264",
+    "examinationRoll": "26UIT051",
+    "prn": "26UG320IT051",
+    "batch": "G"
+  },
+  {
+    "roll": "55",
+    "name": "SHIVAM PURUSHOTTAM AGHAO",
+    "department": "CSE",
+    "erpId": "STACOET26114",
+    "examinationRoll": "26UCS106",
+    "prn": "26UG320CS106",
+    "batch": "D"
+  },
+  {
+    "roll": "56",
+    "name": "SHREYA NILKANTH MANDASE",
+    "department": "CSE",
+    "erpId": "STACOET26118",
+    "examinationRoll": "26UCS110",
+    "prn": "26UG320CS110",
+    "batch": "D"
+  },
+  {
+    "roll": "57",
+    "name": "SHWETA PRADIP AGRE",
+    "department": "IT",
+    "erpId": "STACOET26271",
+    "examinationRoll": "26UIT058",
+    "prn": "26UG320IT058",
+    "batch": "G"
+  },
+  {
+    "roll": "58",
+    "name": "SONAL VIJAY BORKAR",
+    "department": "AI & DS",
+    "erpId": "STACOET26195",
+    "examinationRoll": "26UAD051",
+    "prn": "26UG320AD051",
+    "batch": "A"
+  },
+  {
+    "roll": "59",
+    "name": "SONAM ANANTKUMAR KHARAT",
+    "department": "EXTC",
+    "erpId": "STACOET26397",
+    "examinationRoll": "26UET054",
+    "prn": "26UG320ET054",
+    "batch": "F"
+  },
+  {
+    "roll": "60",
+    "name": "SOURABH GANESH ARMAL",
+    "department": "CHEM",
+    "erpId": "STACOET26434",
+    "examinationRoll": "26UCH028",
+    "prn": "26UG320CH028",
+    "batch": "B"
+  },
+  {
+    "roll": "61",
+    "name": "SRUSHTI KAILAS BHARAD",
+    "department": "CSE",
+    "erpId": "STACOET26128",
+    "examinationRoll": "26UCS121",
+    "prn": "26UG320CS121",
+    "batch": "D"
+  },
+  {
+    "roll": "62",
+    "name": "SUMEET SHESHRAO AMBHORE",
+    "department": "EXTC",
+    "erpId": "STACOET26399",
+    "examinationRoll": "26UET055",
+    "prn": "26UG320ET055",
+    "batch": "F"
+  },
+  {
+    "roll": "63",
+    "name": "SUPRIYA VILAS CHOPADE",
+    "department": "MECH",
+    "erpId": "STACOET26336",
+    "examinationRoll": "26UME055",
+    "prn": "26UG320ME055",
+    "batch": "H"
+  },
+  {
+    "roll": "64",
+    "name": "TEJAL RAVINDRA SAUBHAGE",
+    "department": "AI & DS",
+    "erpId": "STACOET26204",
+    "examinationRoll": "26UAD060",
+    "prn": "26UG320AD060",
+    "batch": "A"
+  },
+  {
+    "roll": "65",
+    "name": "TEJASWINI PRALHAD YADGIRE",
+    "department": "EXTC",
+    "erpId": "STACOET26405",
+    "examinationRoll": "26UET056",
+    "prn": "26UG320ET056",
+    "batch": "F"
+  },
+  {
+    "roll": "66",
+    "name": "TUSHAR BHARAT MHASKE",
+    "department": "MECH",
+    "erpId": "STACOET26338",
+    "examinationRoll": "26UME057",
+    "prn": "26UG320ME057",
+    "batch": "H"
+  },
+  {
+    "roll": "67",
+    "name": "VEDANT SUBHASH BHALERAO",
+    "department": "EXTC",
+    "erpId": "STACOET26400",
+    "examinationRoll": "26UET057",
+    "prn": "26UG320ET057",
+    "batch": "F"
+  },
+  {
+    "roll": "68",
+    "name": "VEDANT SUNIL KALE",
+    "department": "EXTC",
+    "erpId": "STACOET26402",
+    "examinationRoll": "26UET059",
+    "prn": "26UG320ET059",
+    "batch": "F"
+  },
+  {
+    "roll": "69",
+    "name": "VEDIKA VINOD GHARAD",
+    "department": "MECH",
+    "erpId": "STACOET26339",
+    "examinationRoll": "26UME058",
+    "prn": "26UG320ME058",
+    "batch": "H"
+  },
+  {
+    "roll": "70",
+    "name": "VIVEK SANDIP PATIL",
+    "department": "MECH",
+    "erpId": "STACOET26342",
+    "examinationRoll": "26UME061",
+    "prn": "26UG320ME061",
+    "batch": "H"
+  },
+  {
+    "roll": "71",
+    "name": "YASH RAJESHWAR KHARAT",
+    "department": "EXTC",
+    "erpId": "STACOET26406",
+    "examinationRoll": "26UET063",
+    "prn": "26UG320ET063",
+    "batch": "F"
+  },
+  {
+    "roll": "72",
+    "name": "YASH VIJAY ZALTE",
+    "department": "MECH",
+    "erpId": "STACOET26343",
+    "examinationRoll": "26UME063",
+    "prn": "26UG320ME063",
+    "batch": "H"
+  }
+]
