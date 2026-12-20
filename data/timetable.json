@@ -1,0 +1,274 @@
+{
+  "A": [
+    {
+      "date": "21 December 2026",
+      "day": "Monday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "E CHEM",
+      "subjectCode": "BTALFBSSH02P",
+      "examiner": "DR. U.  W. KARHE"
+    },
+    {
+      "date": "22 December 2026",
+      "day": "Tuesday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "TC",
+      "subjectCode": "BTALFAESH02P",
+      "examiner": "PROF. S. A. ZOTE"
+    },
+    {
+      "date": "23 December 2026",
+      "day": "Wednesday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "EG",
+      "subjectCode": "BTALFESME05P",
+      "examiner": "PROF. P. D. TUPKARI, PROF. U. M. MOHOD, PROF. MD. RAJIK"
+    },
+    {
+      "date": "24 December 2026",
+      "day": "Thursday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "BEE",
+      "subjectCode": "BTALFESEE04P",
+      "examiner": "PROF. P. V. GHUBE, PROF. M. S. AWACHAR"
+    }
+  ],
+  "B": [
+    {
+      "date": "21 December 2026",
+      "day": "Monday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "E CHEM",
+      "subjectCode": "BTALFBSSH02P",
+      "examiner": "DR. U.  W. KARHE"
+    },
+    {
+      "date": "22 December 2026",
+      "day": "Tuesday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "TC",
+      "subjectCode": "BTALFAESH02P",
+      "examiner": "PROF. S. A. ZOTE"
+    },
+    {
+      "date": "23 December 2026",
+      "day": "Wednesday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "EG",
+      "subjectCode": "BTALFESME05P",
+      "examiner": "PROF. P. D. TUPKARI, PROF. U. M. MOHOD, PROF. MD. RAJIK"
+    },
+    {
+      "date": "24 December 2026",
+      "day": "Thursday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "BEE",
+      "subjectCode": "BTALFESEE04P",
+      "examiner": "PROF. P. V. GHUBE, PROF. M. S. AWACHAR"
+    }
+  ],
+  "C": [
+    {
+      "date": "21 December 2026",
+      "day": "Monday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "BEE",
+      "subjectCode": "BTALFESEE04P",
+      "examiner": "PROF. P. V. GHUBE, PROF. M. S. AWACHAR"
+    },
+    {
+      "date": "22 December 2026",
+      "day": "Tuesday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "E CHEM",
+      "subjectCode": "BTALFBSSH02P",
+      "examiner": "DR. U.  W. KARHE"
+    },
+    {
+      "date": "23 December 2026",
+      "day": "Wednesday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "TC",
+      "subjectCode": "BTALFAESH02P",
+      "examiner": "PROF. S. A. ZOTE"
+    },
+    {
+      "date": "24 December 2026",
+      "day": "Thursday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "EG",
+      "subjectCode": "BTALFESME05P",
+      "examiner": "PROF. P. D. TUPKARI, PROF. U. M. MOHOD, PROF. MD. RAJIK"
+    }
+  ],
+  "D": [
+    {
+      "date": "21 December 2026",
+      "day": "Monday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "BEE",
+      "subjectCode": "BTALFESEE04P",
+      "examiner": "PROF. P. V. GHUBE, PROF. M. S. AWACHAR"
+    },
+    {
+      "date": "22 December 2026",
+      "day": "Tuesday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "E CHEM",
+      "subjectCode": "BTALFBSSH02P",
+      "examiner": "DR. U.  W. KARHE"
+    },
+    {
+      "date": "23 December 2026",
+      "day": "Wednesday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "TC",
+      "subjectCode": "BTALFAESH02P",
+      "examiner": "PROF. S. A. ZOTE"
+    },
+    {
+      "date": "24 December 2026",
+      "day": "Thursday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "EG",
+      "subjectCode": "BTALFESME05P",
+      "examiner": "PROF. P. D. TUPKARI, PROF. U. M. MOHOD, PROF. MD. RAJIK"
+    }
+  ],
+  "E": [
+    {
+      "date": "21 December 2026",
+      "day": "Monday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "EG",
+      "subjectCode": "BTALFESME05P",
+      "examiner": "PROF. P. D. TUPKARI, PROF. U. M. MOHOD, PROF. MD. RAJIK"
+    },
+    {
+      "date": "22 December 2026",
+      "day": "Tuesday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "BEE",
+      "subjectCode": "BTALFESEE04P",
+      "examiner": "PROF. P. V. GHUBE, PROF. M. S. AWACHAR"
+    },
+    {
+      "date": "23 December 2026",
+      "day": "Wednesday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "E CHEM",
+      "subjectCode": "BTALFBSSH02P",
+      "examiner": "DR. U.  W. KARHE"
+    },
+    {
+      "date": "24 December 2026",
+      "day": "Thursday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "TC",
+      "subjectCode": "BTALFAESH02P",
+      "examiner": "PROF. S. A. ZOTE"
+    }
+  ],
+  "F": [
+    {
+      "date": "21 December 2026",
+      "day": "Monday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "EG",
+      "subjectCode": "BTALFESME05P",
+      "examiner": "PROF. P. D. TUPKARI, PROF. U. M. MOHOD, PROF. MD. RAJIK"
+    },
+    {
+      "date": "22 December 2026",
+      "day": "Tuesday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "BEE",
+      "subjectCode": "BTALFESEE04P",
+      "examiner": "PROF. P. V. GHUBE, PROF. M. S. AWACHAR"
+    },
+    {
+      "date": "23 December 2026",
+      "day": "Wednesday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "E CHEM",
+      "subjectCode": "BTALFBSSH02P",
+      "examiner": "DR. U.  W. KARHE"
+    },
+    {
+      "date": "24 December 2026",
+      "day": "Thursday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "TC",
+      "subjectCode": "BTALFAESH02P",
+      "examiner": "PROF. S. A. ZOTE"
+    }
+  ],
+  "G": [
+    {
+      "date": "21 December 2026",
+      "day": "Monday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "TC",
+      "subjectCode": "BTALFAESH02P",
+      "examiner": "PROF. S. A. ZOTE"
+    },
+    {
+      "date": "22 December 2026",
+      "day": "Tuesday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "EG",
+      "subjectCode": "BTALFESME05P",
+      "examiner": "PROF. P. D. TUPKARI, PROF. U. M. MOHOD, PROF. MD. RAJIK"
+    },
+    {
+      "date": "23 December 2026",
+      "day": "Wednesday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "BEE",
+      "subjectCode": "BTALFESEE04P",
+      "examiner": "PROF. P. V. GHUBE, PROF. M. S. AWACHAR"
+    },
+    {
+      "date": "24 December 2026",
+      "day": "Thursday",
+      "time": "09:00AM - 12:00NOON",
+      "subject": "E CHEM",
+      "subjectCode": "BTALFBSSH02P",
+      "examiner": "DR. U.  W. KARHE"
+    }
+  ],
+  "H": [
+    {
+      "date": "21 December 2026",
+      "day": "Monday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "TC",
+      "subjectCode": "BTALFAESH02P",
+      "examiner": "PROF. S. A. ZOTE"
+    },
+    {
+      "date": "22 December 2026",
+      "day": "Tuesday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "EG",
+      "subjectCode": "BTALFESME05P",
+      "examiner": "PROF. P. D. TUPKARI, PROF. U. M. MOHOD, PROF. MD. RAJIK"
+    },
+    {
+      "date": "23 December 2026",
+      "day": "Wednesday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "BEE",
+      "subjectCode": "BTALFESEE04P",
+      "examiner": "PROF. P. V. GHUBE, PROF. M. S. AWACHAR"
+    },
+    {
+      "date": "24 December 2026",
+      "day": "Thursday",
+      "time": "12:00NOON - 03:00PM",
+      "subject": "E CHEM",
+      "subjectCode": "BTALFBSSH02P",
+      "examiner": "DR. U.  W. KARHE"
+    }
+  ]
+}
